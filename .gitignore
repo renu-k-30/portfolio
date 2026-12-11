@@ -1,0 +1,25 @@
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment secrets & local overrides
+.env
+.env.local
+.env.*
+!.env.example
+.env.*.local
+
+# Local tooling output
+*.tsbuildinfo
+*.log
+*.pem
+*.key
+.vercel
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
